@@ -1,1 +1,1 @@
-# coding-project-template
+# JavaScript Full Stack Capstone Project
