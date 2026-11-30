@@ -76,7 +76,7 @@ const Profile = () => {
                 },
 
                 //Step 1: Task 3
-                body: JSON.stringify(payload)
+                body: JSON.stringify(payload),
 
             });
 
